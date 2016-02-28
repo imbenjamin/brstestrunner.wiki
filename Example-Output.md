@@ -1,4 +1,4 @@
-### Example output from running the script locally
+### Example output
 `python brstestrunner.py --ip 192.168.1.78`
 ```
     ***********************
